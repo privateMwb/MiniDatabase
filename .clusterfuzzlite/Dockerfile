@@ -3,7 +3,7 @@
 # Base image for building the fuzz harnesses under ClusterFuzzLite.
 # ============================================================
 
-FROM gcr.io/oss-fuzz-base/base-builder@sha256:3f007cb3f3f0e3f9d0b7f51fa0bbec822c310bcf786023205c6385703ad60032
+FROM gcr.io/oss-fuzz-base/base-builder@sha256:776070a6a2331b61aa17e6951ba7318be1a1a3df9f3c3228e83151b06a0cc7dd
 
 COPY . $SRC/MiniDatabase
 COPY .clusterfuzzlite/build.sh $SRC/
